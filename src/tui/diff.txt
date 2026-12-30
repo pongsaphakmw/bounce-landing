@@ -1,0 +1,15 @@
+diff --git a/prices.py b/prices.py
+index eb1bd4f..6fd1a43 100644
+--- a/prices.py
++++ b/prices.py
+@@ -3,7 +3,9 @@
+ 
+ def parse_price(text):
+     digits = ""
+-    for char in text.strip():
++    for char in text.strip().removeprefix("฿"):
++        if char == ",":
++            continue
+         if not char.isdigit():
+             break
+         digits += char

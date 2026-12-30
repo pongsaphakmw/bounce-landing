@@ -1,0 +1,5 @@
+exec(open("common.py").read()); world("#0a0f0d", .35)
+CUR = bpy.data.materials.new("cur"); CUR.use_nodes = True; p = CUR.node_tree.nodes["Principled BSDF"]; p.inputs["Emission Color"].default_value = lin("#5EFFB0"); p.inputs["Emission Strength"].default_value = 2.2; p.inputs["Base Color"].default_value = lin("#5EFFB0")
+b, o = bot(col="#1b1e1f", eye=CUR, m=dict(rough=.42, coat=.4, sss=0), rot=A.get("rot", 0)); o.data.materials[0] = mat("orbg", "#00C972")
+floor("#0C0E10", .28)
+light("r", (-4.4, 2.8, 3.6), (0, 0, 1.3), 700, 1.4, "#dfeee8", 5); light("r2", (4.6, 2.2, 2.4), (0, 0, 1.2), 380, 1.0, "#9fe8c8", 4); light("k", (1.5, -3.5, 6.5), (0, 0, 1.6), 170, 4); light("f", (0, -8, .6), (0, 0, 1), 26, 6, "#bfe9d8")

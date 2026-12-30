@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bounce · AI ที่ตรวจงานตัวเองก่อนบอกว่าเสร็จ</title>
+<meta name="description" content="บอทที่ทำงานแทน ผู้ช่วยเขียนโค้ดในเทอร์มินัล และสมุดจดที่ AI อ่านได้">
+<link rel="icon" href="art/mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@500;600&family=IBM+Plex+Sans+Thai:wght@300;400;500;600&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
+</head>
+<body>
+<header class="nav dark"><div class="wrap">
+  <a class="brand" href="#top"><img src="art/mark.svg" alt="" width="34" height="34">Bounce</a>
+  <a class="l" href="#bot">ทำงานแทน</a><a class="l" href="#code">เขียนโค้ด</a><a class="l" href="#note">จดโน้ต</a><a class="l" href="#today">ใช้อะไรได้แล้ว</a>
+  <a class="btn" href="#install">ติดตั้ง Bounce Bot</a>
+</div></header>
+<main id="top">
+
+<section class="hero dark"><div class="wrap">
+  <h1>ยังไม่ผ่าน<br>ก็เด้งกลับ<br>ไปทำต่อ</h1>
+  <div class="say"><p class="lead"><b>AI ที่ตรวจงานตัวเองก่อนบอกว่าเสร็จ</b> <span class="c">Bounce มี<span class="nw">บอท</span>ที่ทำงานแทน ผู้ช่วยเขียนโค้ด และ<span class="nw">สมุดจด</span>ที่ AI อ่านได้ ใช้แค่ตัวเดียวก็ได้ <span class="nw">ไม่ต้องยกชุด</span></span></p>
+    <div class="act"><a class="btn" href="#install">ติดตั้ง Bounce Bot</a><a class="lnk" href="#proof">ดูงานจริงหนึ่งงาน</a></div></div>
+  <div class="stage live"><div class="bot" data-blink>
+      <img class="open" src="art/bot-open.webp" width="1400" height="1465" alt="มาสคอตของ Bounce ตัวกลมสีเขียว มีลูกบอลลอยอยู่เหนือหัว"><img class="half" src="art/bot-half.webp" width="1400" height="1465" alt=""><img class="shut" src="art/bot-shut.webp" width="1400" height="1465" alt="">
+      <img class="orb" src="art/orb.webp" width="360" height="360" alt="">
+    </div>
+    <div class="win"><div class="shot"><picture><source media="(max-width:700px)" srcset="art/phone-goal-3-th.webp" width="780" height="1688"><img src="art/hero-chat.webp" width="2560" height="1880" alt="หน้าแชต Bounce Bot บอทรายงานว่าแก้ตะกร้าเสร็จและบรรลุเป้าหมายหลังตรวจสามรอบ"></picture></div>
+    <p class="cap">หน้าจอทุกภาพในหน้านี้มาจากโปรแกรมจริง ร้านค้า บทสนทนา โน้ต และตัวเลขเป็นข้อมูลตัวอย่าง</p></div>
+  </div>
+</div></section>
+
+<section class="fam" id="family"><div class="wrap">
+  <h2>เลือกตามงานที่<span class="nw">อยากให้ช่วย</span></h2>
+  <div class="tiles">
+    <a class="tile t-bot" href="#bot"><div class="t"><div><h3>ทำงานแทน</h3><span class="n geist">Bounce Bot</span></div><p><span class="nw">บอท</span>ที่ใช้แอป เว็บ และไฟล์แทนคุณ ทำงานคนเดียวหรือช่วยกันเป็นทีมก็ได้</p></div><img class="art" src="art/huddle.webp" width="1500" height="1078" alt="บอทสี่ตัวสี่สียืนล้อมวงหันหน้าเข้าหากัน"></a>
+    <a class="tile t-code dark" href="#code"><div class="t"><div><h3>เขียนโค้ด</h3><span class="n mono">bounce</span></div><p>ผู้ช่วยใน<span class="nw">เทอร์มินัล</span> งานจบเมื่อชุดทดสอบผ่าน</p></div><img class="art" src="art/term-tile.webp" width="1300" height="1127" alt="บอทสีดำในความมืด ตาเป็นเคอร์เซอร์สีเขียว"></a>
+    <a class="tile t-note" href="#note"><div class="t"><div><h3>จดให้ AI อ่านได้</h3><span class="n geist">Project M</span></div><p>โน้ตกับงานอยู่ในเครื่องคุณ และเปิดให้ AI ที่คุณเลือก</p></div><img class="art" src="art/paper.webp" width="1500" height="1000" alt="ลูกบอลสีน้ำตาลทองวางอยู่บนกองกระดาษ"></a>
+  </div>
+</div></section>
+
+<section class="proof dark" id="proof"><div class="wrap"><div class="rounds"><div class="sticky">
+  <div class="top"><h2>งานเดียว ตรวจสามรอบ</h2><p class="lead"><span class="c">ให้<span class="nw">บอท</span>ดูแลเว็บร้านก่อน<span class="nw">เซลปีใหม่</span> งานนี้จะนับว่าเสร็จเมื่อครบสามข้อ</span></p></div>
+  <div class="cards">
+    <article class="round on"><div><h3><small>รอบที่ 1</small>ผ่าน 1 จาก 3</h3><p>ลิงก์เปิดได้ครบแล้ว แต่ราคา 2 รายการ<span class="nw">ยังไม่ตรงกับไฟล์</span></p></div><div class="shot"><picture><source media="(max-width:700px)" srcset="art/gm-check1.webp" width="700" height="350"><img src="art/goal-1-check-th.webp" width="1200" height="864" alt="ผลตรวจรอบที่ 1 ผ่านหนึ่งข้อจากสามข้อ"></picture></div></article>
+    <article class="round"><div><h3><small>รอบที่ 2</small>ผ่าน 2 จาก 3</h3><p>ราคาตรงแล้ว แต่ชุดทดสอบตะกร้า<span class="nw">ยังไม่ผ่าน 1 ข้อ</span></p></div><div class="shot"><picture><source media="(max-width:700px)" srcset="art/gm-check2.webp" width="700" height="350"><img src="art/goal-2-check-th.webp" width="1200" height="1020" alt="ผลตรวจรอบที่ 2 ผ่านสองข้อจากสามข้อ"></picture></div></article>
+    <article class="round"><div><h3><small>รอบที่ 3</small>ผ่านครบ</h3><p>แก้จุดที่ตะกร้าลดราคาซ้อน ชุดทดสอบผ่าน <span class="nw"><span class="nw">เป้าหมาย</span>จึงปิด</span></p></div><div class="shot r3"><picture><source media="(max-width:700px)" srcset="art/gm-check3.webp" width="934" height="474"><img src="art/goal-3-crop.webp" width="1200" height="514" alt="ข้อความสุดท้ายของบอทและป้ายบรรลุเป้าหมายหลังสามรอบ"></picture></div></article>
+  </div>
+  <div class="floor" aria-label="เลือกรอบ"><div class="line"></div><button type="button" style="left:12%">รอบที่ 1</button><button type="button" style="left:42%">รอบที่ 2</button><button type="button" style="left:72%">รอบที่ 3</button><img class="ball" src="art/orb.webp" width="360" height="360" alt=""><div class="end"><div class="bot"><img class="open" src="art/bot-open.webp" width="1400" height="1465" alt=""><img class="half" src="art/bot-half.webp" width="1400" height="1465" alt=""><img class="shut" src="art/bot-shut.webp" width="1400" height="1465" alt=""></div></div></div>
+</div></div>
+<p class="cap" style="max-width:46em">การตรวจใช้โมเดลเดียวกับ<span class="nw">บอท</span> ถ้าอยากให้แน่นกว่านั้น ใส่คำสั่งตรวจของคุณเองได้ แล้วคำสั่งนั้นต้องผ่านด้วย ถ้างานไม่ขยับหรือครบ 50 รอบ <span class="nw">บอท</span>จะหยุดรอคุณ</p>
+</div></section>
+
+<section class="crew" id="bot"><div class="wrap hd"><h2>ทำงานแทนคุณ<br>แต่ไม่ข้ามหัวคุณ</h2><p class="lead"><b class="geist">Bounce Bot</b> <span class="c">ใช้แอป เว็บ และไฟล์<span class="nw">แทนคุณได้</span> ส่วนเรื่องไหนต้องถามก่อน คุณเป็นคนเลือก</span></p></div>
+<img class="team" src="art/team.webp" width="2700" height="900" alt=""></section>
+<section class="gal"><ul class="rail" tabindex="0" aria-label="ตัวอย่างงานของ Bounce Bot">
+  <li><div class="pic" style="background:#CFE9DD"><picture><source media="(max-width:700px)" srcset="art/gm-approval.webp" width="464" height="754"><img class="p-ap" src="art/approval-card-th.webp" width="1024" height="606" alt="การ์ดขออนุมัติส่งอีเมล มีผู้รับ หัวข้อ เนื้อความ และปุ่มส่งกับละทิ้ง" loading="lazy"></picture></div><p><b>อีเมลยังไม่ออก จนกว่าคุณจะ<span class="nw">กดส่ง</span></b> <span class="nw">บอท</span>ร่างให้ครบทั้งผู้รับ หัวข้อ และเนื้อความ คุณอ่านแล้ว<span class="nw">กดส่ง</span>หรือละทิ้งได้จากการ์ดใบเดียว</p></li>
+  <li><div class="pic" style="background:#DCD6F7"><picture><source media="(max-width:700px)" srcset="art/gm-group.webp" width="780" height="1262"><img class="p-group" src="art/g-group.webp" width="1400" height="990" alt="แชตกลุ่มที่บอทสามตัวช่วยกันตอบเรื่องลูกค้า" loading="lazy"></picture></div><p><b>ถามครั้งเดียว <span class="nw">บอท</span>สามตัวช่วยกันตอบ</b> ตัวหนึ่งอ่านแชตลูกค้า ตัวหนึ่งร่างคำตอบ อีกตัวเช็กกับโค้ดของร้าน ใส่<span class="nw">บอท</span>ในกลุ่มเดียวกันได้ 2 ถึง 10 ตัว</p></li>
+  <li><div class="pic" style="background:#F7E3BD"><picture><img class="p-rule" src="art/g-rule.webp" width="780" height="504" alt="ผู้ใช้เตือนบอทเรื่องส่งฟรี แล้วแอปบันทึกเป็นกฎ" loading="lazy"></picture></div><p><b>เตือนครั้งเดียว <span class="nw">บอท</span>จดเป็นกฎ</b> บอกว่าอย่าเสนอส่งฟรีเอง ครั้งหน้าถ้า<span class="nw">บอท</span><span class="nw">กำลัง</span>จะทำแบบนั้น มันจะถามคุณก่อน ต้องตั้งโมเดลตรวจการอนุมัติไว้ด้วย</p></li>
+  <li><div class="pic" style="background:#CFDDFB"><picture><source media="(max-width:700px)" srcset="art/gm-page.webp" width="990" height="860"><img class="p-page" src="art/g-page.webp" width="2030" height="1050" alt="หน้าสรุปยอดขายที่บอทสร้าง มีกราฟและตัวเลข" loading="lazy"></picture></div><p><b>ขอตัวเลข ได้หน้าเว็บกลับมา</b> สั่งประโยคเดียว ได้หน้าสรุปที่เปิดเต็มจอ แก้ต่อ และแชร์ลิงก์ให้ทีมดูได้</p></li>
+  <li><div class="pic" style="background:#DDE2E0"><picture><source media="(max-width:700px)" srcset="art/gm-routine.webp" width="736" height="1166"><img class="p-rt" src="art/g-routine.webp" width="760" height="1064" alt="หน้าตั้งรูทีนให้บอทสรุปยอดตอนแปดโมงครึ่ง" loading="lazy"></picture></div><p><b>แปดโมงครึ่ง สรุปยอดมารอแล้ว</b> ให้<span class="nw">บอท</span>ทำงานซ้ำตามเวลา หรือเมื่อมีอีเมล webhook หรือเหตุการณ์จาก GitHub เข้ามา ทำงานเฉพาะตอนที่เซิร์ฟเวอร์ของคุณเปิดอยู่</p></li>
+</ul><div class="wrap"><div class="ctl"><button type="button" data-go="-1" aria-label="ภาพก่อนหน้า"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M12.5 4 6.5 10l6 6"/></svg></button><button type="button" data-go="1" aria-label="ภาพถัดไป"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="m7.5 4 6 6-6 6"/></svg></button></div>
+<div class="modes"><h3>อยากให้ถามบ่อยแค่ไหน ตั้งเองได้</h3><dl>
+<div><dt>ถามก่อน</dt><dd>ขอคำยืนยันก่อนส่ง ใช้จ่าย หรือเปลี่ยนแปลงอะไร</dd></div><div><dt>อัตโนมัติ</dt><dd>มีโมเดลอีกตัวคอยเทียบกับสิ่งที่คุณสั่ง ถ้าไม่ตรงจะเบรกไว้ก่อน</dd></div><div><dt>ไม่ต้องถาม</dt><dd>ทำได้เลยเกือบทุกอย่าง ยกเว้นส่งข้อความในนามคุณ หรือสิ่งที่คุณตั้งกฎห้ามไว้</dd></div></dl></div></div></section>
+
+<section class="code dark" id="code"><div class="wrap"><div class="g">
+  <div><h2><span class="nw">โมเดลบอกว่าเสร็จ</span><br><span class="nw">ชุดทดสอบบอกว่ายัง</span></h2><p class="lead"><b class="mono">bounce</b> <span class="c">คือผู้ช่วยเขียนโค้ดใน<span class="nw">เทอร์มินัล</span> ให้<span class="nw">เป้าหมาย</span>กับคำสั่งตรวจหนึ่งคำสั่ง แล้วมีแค่ผลของคำสั่งนั้นที่ตัดสินว่างานเสร็จ</span></p>
+    <ul class="steps" aria-label="ดูทีละช่วง"><li><button type="button" aria-pressed="true">บอกว่าเสร็จ แต่ตรวจไม่ผ่าน</button></li><li><button type="button" aria-pressed="false">ถามก่อนรันคำสั่ง</button></li><li><button type="button" aria-pressed="false">ตรวจผ่าน งานจึงจบ</button></li><li><button type="button" aria-pressed="false">ดูทุกบรรทัดที่แก้</button></li></ul></div>
+  <div class="termbox"><img class="bot2" src="art/term-bot.webp" width="1000" height="1035" alt=""><img class="orb2" src="art/term-orb.webp" width="260" height="261" alt="">
+    <div class="term"><div class="s" data-i="0"><pre class="wd"><span style="color:#8D949C">goal: read every price staff type · check: python3 -m unittest · at most 8 turns</span>
+<span style="color:#8D949C">goal 0/8 · the check failed (exit code 1) · FAILED (failures=3)</span>
+
+<span style="color:#22D68A;font-weight:700">&gt; </span>goal 1/8: read every price staff type
+
+The check fails on three tests. I'll hand the parser to builder.
+<span style="color:#8D949C">• task subagent_type="builder" description="Fix parse_price in pric…</span>
+<span style="color:#8D949C">• read_file file_path="/prices.py"</span>
+<span style="color:#8D949C">• edit_file file_path="/prices.py" old_string=" if not char.isdig… · allowed</span>
+<span style="color:#8D949C">builder finished · 11k in 350 out tok · 5.4s</span>
+<span style="color:#8D949C">summary: Changed `prices.py`: commas are skipped.</span>
+
+Done. Prices with commas are read correctly now.
+<span style="color:#8D949C">goal 1/8 · the check failed (exit code 1) · FAILED (failures=1) · 22k tok</span>
+
+<span style="color:#22D68A;font-weight:700">&gt; </span>goal 2/8: the check failed (exit code 1)
+
+One test still fails, so it is not done.
+
+&gt;
+<span style="color:#0C0E10;background:#D7DADD">goal 2/8 · scripted-model · build/chat · 21k in  running... · Enter sends into this turn, Tab queues</span></pre><pre class="nr"><span style="color:#8D949C">goal: read every price staff type · check:</span>
+<span style="color:#8D949C">python3 -m unittest · at most 8 turns</span>
+<span style="color:#8D949C">goal 0/8 · the check failed (exit code 1) ·</span>
+<span style="color:#8D949C">FAILED (failures=3)</span>
+
+<span style="color:#22D68A;font-weight:700">&gt; </span>goal 1/8: read every price staff type
+
+The check fails on three tests. I'll hand the
+parser to builder.
+<span style="color:#8D949C">• task subagent_type="builder"</span>
+<span style="color:#8D949C">description="Fix parse_price in pric…</span>
+<span style="color:#8D949C">• read_file file_path="/prices.py"</span>
+<span style="color:#8D949C">• edit_file file_path="/prices.py"</span>
+<span style="color:#8D949C">old_string=" if not char.isdig… · allowed</span>
+<span style="color:#8D949C">builder finished · 11k in 350 out tok · 5.2s</span>
+<span style="color:#8D949C">summary: Changed `prices.py`: commas are</span>
+<span style="color:#8D949C">skipped.</span>
+
+Done. Prices with commas are read correctly
+now.
+<span style="color:#8D949C">goal 1/8 · the check failed (exit code 1) ·</span>
+<span style="color:#8D949C">FAILED (failures=1) · 22k tok</span>
+
+<span style="color:#22D68A;font-weight:700">&gt; </span>goal 2/8: the check failed (exit code 1)
+
+One test still fails, so it is not done.
+Sending
+
+&gt;
+<span style="color:#0C0E10;background:#D7DADD"> running... · Enter sends into this turn, Tab </span></pre></div><div class="s" data-i="1" inert><pre class="wd"><span style="color:#8D949C">• task subagent_type="builder" description="Fix parse_price in pric…</span>  <span style="color:#8D949C">│</span><span style="text-decoration:underline">Agents</span>
+<span style="color:#8D949C">• read_file file_path="/prices.py"</span>                                    <span style="color:#8D949C">│</span>builder
+<span style="color:#8D949C">• edit_file file_path="/prices.py" old_string=" if not char.isdig… ·</span>  <span style="color:#8D949C">│</span>
+<span style="color:#8D949C">allowed</span>                                                               <span style="color:#8D949C">│</span>
+<span style="color:#8D949C">builder finished · 11k in 350 out tok · 5.4s</span>                          <span style="color:#8D949C">│</span>
+<span style="color:#8D949C">summary: Changed `prices.py`: commas are skipped.</span>                     <span style="color:#8D949C">│</span>
+                                                                      <span style="color:#8D949C">│</span>
+Done. Prices with commas are read correctly now.                      <span style="color:#8D949C">│</span>
+<span style="color:#8D949C">goal 1/8 · the check failed (exit code 1) · FAILED (failures=1) · 22k</span> <span style="color:#8D949C">│</span>
+<span style="color:#8D949C">tok</span>                                                                   <span style="color:#8D949C">│</span>
+                                                                      <span style="color:#8D949C">│</span>
+<span style="color:#22D68A;font-weight:700">&gt; </span>goal 2/8: the check failed (exit code 1)                            <span style="color:#8D949C">│</span>
+                                                                      <span style="color:#8D949C">│</span>
+One test still fails, so it is not done. Sending it back to builder.  <span style="color:#8D949C">│</span>
+<span style="color:#8D949C">• task subagent_type="builder" description="test_baht_sign still fa…</span>  <span style="color:#8D949C">│</span>
+<span style="color:#E9C46A">? execute command="python3 -m unittest"</span>                               <span style="color:#8D949C">│</span>
+<span style="color:#D7DADD;background:#262A2E">                                                                                                    </span>
+<span style="color:#D7DADD;background:#262A2E"> </span><span style="color:#D7DADD;background:#262A2E;font-weight:700">Would you like to run the following command?</span><span style="color:#D7DADD;background:#262A2E">                                                       </span>
+<span style="color:#D7DADD;background:#262A2E">                                                                                                    </span>
+<span style="color:#D7DADD;background:#262A2E"> asked by builder                                                                                   </span>
+<span style="color:#D7DADD;background:#262A2E"> $ python3 -m unittest                                                                              </span>
+<span style="color:#D7DADD;background:#262A2E">                                                                                                    </span>
+<span style="color:#D7DADD;background:#262A2E"> </span><span style="color:#0C0E10;background:#5FD9E6">› 1. Yes, this call only (y)                                                                      </span><span style="color:#D7DADD;background:#262A2E"> </span>
+<span style="color:#D7DADD;background:#262A2E">   2. Yes, and don't ask again for these exact commands until the daemon stops                      </span>
+<span style="color:#D7DADD;background:#262A2E">   3. Yes, and don't ask again for these exact commands in this workspace (saved in                 </span>
+<span style="color:#D7DADD;background:#262A2E">      .bounce/settings.local.json)                                                                  </span>
+<span style="color:#D7DADD;background:#262A2E">   4. No (n, or Esc at once)                                                                        </span>
+<span style="color:#D7DADD;background:#262A2E">                                                                                                    </span>
+<span style="color:#D7DADD;background:#262A2E"> </span><span style="color:#A3A9AF;background:#262A2E">Enter gives the answer · other keys type your message</span><span style="color:#D7DADD;background:#262A2E">                                              </span>
+<span style="color:#0C0E10;background:#D7DADD">goal 2/8 · scripted-model · build/chat · 21k in 546 ou running... 4s · Enter gives the chosen answer</span></pre><pre class="nr"><span style="color:#8D949C">• read_file file_path="/prices.py"</span>
+<span style="color:#8D949C">• edit_file file_path="/prices.py"</span>
+<span style="color:#8D949C">old_string=" if not char.isdig… · allowed</span>
+<span style="color:#8D949C">builder finished · 11k in 350 out tok · 5.2s</span>
+<span style="color:#8D949C">summary: Changed `prices.py`: commas are</span>
+<span style="color:#8D949C">skipped.</span>
+
+Done. Prices with commas are read correctly
+now.
+<span style="color:#8D949C">goal 1/8 · the check failed (exit code 1) ·</span>
+<span style="color:#8D949C">FAILED (failures=1) · 22k tok</span>
+
+<span style="color:#22D68A;font-weight:700">&gt; </span>goal 2/8: the check failed (exit code 1)
+
+One test still fails, so it is not done.
+Sending it back to builder.
+<span style="color:#8D949C">• task subagent_type="builder"</span>
+<span style="color:#8D949C">description="test_baht_sign still fa…</span>
+<span style="color:#E9C46A">? execute command="python3 -m unittest"</span>
+<span style="color:#D7DADD;background:#262A2E">                                              </span>
+<span style="color:#D7DADD;background:#262A2E"> </span><span style="color:#D7DADD;background:#262A2E;font-weight:700">Would you like to run the following command?</span><span style="color:#D7DADD;background:#262A2E"> </span>
+<span style="color:#D7DADD;background:#262A2E">                                              </span>
+<span style="color:#D7DADD;background:#262A2E"> asked by builder                             </span>
+<span style="color:#D7DADD;background:#262A2E"> $ python3 -m unittest                        </span>
+<span style="color:#D7DADD;background:#262A2E">                                              </span>
+<span style="color:#D7DADD;background:#262A2E"> </span><span style="color:#0C0E10;background:#5FD9E6">› 1. Yes, this call only (y)                </span><span style="color:#D7DADD;background:#262A2E"> </span>
+<span style="color:#D7DADD;background:#262A2E">   2. Yes, and don't ask again for these      </span>
+<span style="color:#D7DADD;background:#262A2E">      exact commands until the daemon stops   </span>
+<span style="color:#D7DADD;background:#262A2E">   3. Yes, and don't ask again for these      </span>
+<span style="color:#D7DADD;background:#262A2E">      exact commands in this workspace (saved </span>
+<span style="color:#D7DADD;background:#262A2E">      in .bounce/settings.local.json)         </span>
+<span style="color:#D7DADD;background:#262A2E">   4. No (n, or Esc at once)                  </span>
+<span style="color:#D7DADD;background:#262A2E">                                              </span>
+<span style="color:#D7DADD;background:#262A2E"> </span><span style="color:#A3A9AF;background:#262A2E">Enter gives the answer · other keys type</span><span style="color:#D7DADD;background:#262A2E">     </span>
+<span style="color:#D7DADD;background:#262A2E"> </span><span style="color:#A3A9AF;background:#262A2E">your message</span><span style="color:#D7DADD;background:#262A2E">                                 </span>
+<span style="color:#0C0E10;background:#D7DADD"> running... 4s · Enter gives the chosen answer</span></pre></div><div class="s" data-i="2" inert><pre class="wd"><span style="color:#8D949C">goal: read every price staff type · check: python3 -m unittest · at most 8 turns</span>
+<span style="color:#8D949C">goal 0/8 · the check failed (exit code 1) · FAILED (failures=3)</span>
+
+<span style="color:#22D68A;font-weight:700">&gt; </span>goal 1/8: read every price staff type
+
+The check fails on three tests. I'll hand the parser to builder.
+<span style="color:#8D949C">• task subagent_type="builder" description="Fix parse_price in pric…</span>
+<span style="color:#8D949C">• read_file file_path="/prices.py"</span>
+<span style="color:#8D949C">• edit_file file_path="/prices.py" old_string=" if not char.isdig… · allowed</span>
+<span style="color:#8D949C">builder finished · 11k in 350 out tok · 5.4s</span>
+<span style="color:#8D949C">summary: Changed `prices.py`: commas are skipped.</span>
+
+Done. Prices with commas are read correctly now.
+<span style="color:#8D949C">goal 1/8 · the check failed (exit code 1) · FAILED (failures=1) · 22k tok</span>
+
+<span style="color:#22D68A;font-weight:700">&gt; </span>goal 2/8: the check failed (exit code 1)
+
+One test still fails, so it is not done. Sending it back to builder.
+<span style="color:#8D949C">• task subagent_type="builder" description="test_baht_sign still fa…</span>
+<span style="color:#8D949C">• execute command="python3 -m unittest" · allowed</span>
+<span style="color:#8D949C">• edit_file file_path="/prices.py" old_string=" for char in text.stri… · allowed</span>
+<span style="color:#8D949C">builder finished · 11k in 236 out tok · 7.9s</span>
+<span style="color:#8D949C">summary: Changed `prices.py`: a leading ฿ is dropped.</span>
+
+Prices with commas and with ฿ are read correctly. The change is in <span style="color:#E9C46A">prices.py</span>.
+<span style="color:#8D949C">goal 2/8 · the check passes · OK · 46k tok</span>
+<span style="color:#8D949C">goal met: the check passes after 2 iterations · 46k tok</span>
+&gt;
+<span style="color:#0C0E10;background:#D7DADD">scripted-model · build/chat · 45k in 950 out tok · ctx -      /help for keys · /exit or Ctrl+C quits</span></pre><pre class="nr">parser to builder.
+<span style="color:#8D949C">• task subagent_type="builder"</span>
+<span style="color:#8D949C">description="Fix parse_price in pric…</span>
+<span style="color:#8D949C">• read_file file_path="/prices.py"</span>
+<span style="color:#8D949C">• edit_file file_path="/prices.py"</span>
+<span style="color:#8D949C">old_string=" if not char.isdig… · allowed</span>
+<span style="color:#8D949C">builder finished · 11k in 350 out tok · 5.2s</span>
+<span style="color:#8D949C">summary: Changed `prices.py`: commas are</span>
+<span style="color:#8D949C">skipped.</span>
+
+Done. Prices with commas are read correctly
+now.
+<span style="color:#8D949C">goal 1/8 · the check failed (exit code 1) ·</span>
+<span style="color:#8D949C">FAILED (failures=1) · 22k tok</span>
+
+<span style="color:#22D68A;font-weight:700">&gt; </span>goal 2/8: the check failed (exit code 1)
+
+One test still fails, so it is not done.
+Sending it back to builder.
+<span style="color:#8D949C">• task subagent_type="builder"</span>
+<span style="color:#8D949C">description="test_baht_sign still fa…</span>
+<span style="color:#8D949C">• execute command="python3 -m unittest" ·</span>
+<span style="color:#8D949C">allowed</span>
+<span style="color:#8D949C">• edit_file file_path="/prices.py"</span>
+<span style="color:#8D949C">old_string=" for char in text.stri… · allowed</span>
+<span style="color:#8D949C">builder finished · 11k in 236 out tok · 7.6s</span>
+<span style="color:#8D949C">summary: Changed `prices.py`: a leading ฿ is</span>
+<span style="color:#8D949C">dropped.</span>
+
+Prices with commas and with ฿ are read
+correctly. The change is in <span style="color:#E9C46A">prices.py</span>.
+<span style="color:#8D949C">goal 2/8 · the check passes · OK · 46k tok</span>
+<span style="color:#8D949C">goal met: the check passes after 2 iterations</span>
+<span style="color:#8D949C">· 46k tok</span>
+&gt;
+<span style="color:#0C0E10;background:#D7DADD">scripted-model · build/chat · 45k in 950 out  </span></pre></div><div class="s" data-i="3" inert><pre class="wd"><span style="color:#8D949C">what the agent changed in this session · Esc closes</span>
+<span style="font-weight:700">diff --git a/prices.py b/prices.py</span>
+<span style="color:#8D949C">index eb1bd4f..6fd1a43 100644</span>
+<span style="color:#8D949C">--- a/prices.py</span>
+<span style="color:#8D949C">+++ b/prices.py</span>
+<span style="color:#4FD1E0">@@ -3,7 +3,9 @@</span>
+
+ def parse_price(text):
+     digits = ""
+<span style="color:#FF6B78">-    for char in text.strip():</span>
+<span style="color:#22D68A">+    for char in text.strip().removeprefix("฿"):</span>
+<span style="color:#22D68A">+        if char == ",":</span>
+<span style="color:#22D68A">+            continue</span>
+         if not char.isdigit():
+             break
+         digits += char
+
+&gt;
+<span style="color:#0C0E10;background:#D7DADD">scripted-model · build/chat · 45k in 950 out tok · ctx -      /help for keys · /exit or Ctrl+C quits</span></pre><pre class="nr"><span style="color:#8D949C">what the agent changed in this session · Esc c</span>
+<span style="font-weight:700">diff --git a/prices.py b/prices.py</span>
+<span style="color:#8D949C">index eb1bd4f..6fd1a43 100644</span>
+<span style="color:#8D949C">--- a/prices.py</span>
+<span style="color:#8D949C">+++ b/prices.py</span>
+<span style="color:#4FD1E0">@@ -3,7 +3,9 @@</span>
+
+ def parse_price(text):
+     digits = ""
+<span style="color:#FF6B78">-    for char in text.strip():</span>
+<span style="color:#22D68A">+    for char in text.strip().removeprefix("฿"</span>
+<span style="color:#22D68A">+        if char == ",":</span>
+<span style="color:#22D68A">+            continue</span>
+         if not char.isdigit():
+             break
+         digits += char
+
+&gt;
+<span style="color:#0C0E10;background:#D7DADD">scripted-model · build/chat · 45k in 950 out  </span></pre></div></div><p class="cap">บันทึกจาก bounce ตัวจริง ไฟล์ ชุดทดสอบ และการตรวจทำงานจริง มีแค่คำพูดของโมเดลที่เขียนบทไว้</p></div>
+</div>
+<div class="facts"><p><b>คำสั่งรันใน<span class="nw">แซนด์บ็อกซ์</span></b> เขียนได้เฉพาะโปรเจกต์กับโฟลเดอร์ชั่วคราว ต่อเน็ตได้เฉพาะ<span class="nw">โฮสต์</span>ที่คุณอนุญาต แต่ยังอ่านไฟล์ส่วนใหญ่ในเครื่องได้</p><p><b><span class="mono">/rewind</span> พากลับได้</b> ย้อนบทสนทนาและไฟล์ที่ agent แก้ไปยังรอบก่อน โดยไม่แตะประวัติ git ของคุณ</p><p><b><span class="mono">bounce trace</span> เปิดดูได้</b> เห็นการเรียกโมเดล เครื่องมือ และคำสั่งของแต่ละรอบ พร้อมเวลา</p></div>
+</div></section>
+
+<section class="note" id="note"><div class="wrap">
+  <div class="hd"><h2>จดครั้งเดียว<br>AI ของคุณ<br>อ่านต่อได้</h2><p class="lead"><b class="geist">Project M</b> <span class="c">เก็บโน้ตกับงานไว้ในเครื่องคุณ แล้วเปิดให้ AI ที่คุณเลือกเข้ามาอ่าน จดเพิ่ม และอัปเดตงานได้</span></p><img class="paper" src="art/paper.webp" width="1500" height="1000" alt=""></div>
+  <div class="win"><div class="shot"><picture><source media="(max-width:700px)" srcset="art/m-note-s.webp" width="1400" height="1412"><img src="art/m-note.webp" width="2560" height="1600" loading="lazy" alt="หน้าโน้ตกติกาส่วนลดในตะกร้าใน Project M มีลิงก์ไปโน้ตอื่น และรายการที่ลิงก์กลับมา"></picture></div></div>
+  <div class="pair"><div><div class="shot"><picture><source media="(max-width:700px)" srcset="art/m-board-s.webp" width="1340" height="570"><img src="art/m-board.webp" width="2026" height="730" loading="lazy" alt="กระดานงานสามช่อง ยังไม่ทำ กำลังทำ และเสร็จแล้ว"></picture></div><p><b>งานกับโน้ตอยู่ที่เดียวกัน</b> ดูเป็นรายการหรือเป็น<span class="nw">กระดาน</span>ก็ได้ และลิงก์งานกลับไปหาโน้ตที่เกี่ยวข้องได้</p></div>
+  <div><div class="shot"><img src="art/m-connect.webp" width="1600" height="1122" loading="lazy" alt="หน้าตั้งค่าการเชื่อมต่อ AI แสดงที่อยู่ในเครื่อง รหัสที่ซ่อนไว้ และปุ่มคัดลอกค่า"></div><p><b>คัดลอกค่าไปวาง AI ก็ต่อได้</b> รับเฉพาะโปรแกรมในเครื่องเดียวกันที่มีรหัส สิ่งที่ AI อ่านไปอาจถูกส่งถึงผู้ให้บริการโมเดลของ AI ตัวนั้น</p></div></div>
+</div></section>
+<section class="join" id="join"><div class="wrap g">
+  <div><h2><span class="mono">bounce</span> เปิด<span class="nw">สมุดจด</span>ของคุณได้</h2><p class="lead"><span class="c">ถามใน<span class="nw">เทอร์มินัล</span>ว่าทำอะไรค้างอยู่ bounce จะขออนุญาตก่อน แล้วไปอ่านรายการงานจาก Project M ในเครื่องเดียวกัน</span></p><p class="cap">ทั้งสองโปรแกรมทำงานจริงและต่อกันจริงผ่าน MCP โน้ตเป็นข้อมูลตัวอย่าง คำพูดของโมเดลเขียนบทไว้</p></div>
+  <div class="two"><div class="shot brd"><img src="art/m-doing.webp" width="638" height="394" loading="lazy" alt="ช่องกำลังทำใน Project M มีสองงาน แก้ส่วนลดซ้อนในตะกร้า และเพิ่มเทสต์คูปองหมดอายุ"></div><div class="term"><pre class="wd"><span style="color:#22D68A;font-weight:700">&gt; </span>what am I in the middle of? check my notes
+<span style="color:#8D949C">• tool_search query="list tasks"</span>
+<span style="color:#E9C46A">? call_tool name="mcp__notes__list_tasks" args={"status_filter":"doing"}</span>
+
+<span style="color:#D7DADD;background:#262A2E">                                                                                                    </span>
+<span style="color:#D7DADD;background:#262A2E"> </span><span style="color:#D7DADD;background:#262A2E;font-weight:700">Would you like to allow mcp__notes__list_tasks?</span><span style="color:#D7DADD;background:#262A2E">                                                    </span>
+<span style="color:#D7DADD;background:#262A2E">                                                                                                    </span>
+<span style="color:#D7DADD;background:#262A2E"> status_filter="doing"                                                                              </span>
+<span style="color:#D7DADD;background:#262A2E">                                                                                                    </span>
+<span style="color:#D7DADD;background:#262A2E"> </span><span style="color:#0C0E10;background:#5FD9E6">› 1. Yes, this call only (y)                                                                      </span><span style="color:#D7DADD;background:#262A2E"> </span>
+<span style="color:#D7DADD;background:#262A2E">   2. Yes, and don't ask again for mcp__notes__list_tasks, whatever its arguments, until the daemon </span>
+<span style="color:#D7DADD;background:#262A2E">      stops                                                                                         </span>
+<span style="color:#D7DADD;background:#262A2E">   3. Yes, and don't ask again for mcp__notes__list_tasks, whatever its arguments, in this          </span>
+<span style="color:#D7DADD;background:#262A2E">      workspace (saved in .bounce/settings.local.json)                                              </span>
+<span style="color:#D7DADD;background:#262A2E">   4. No (n, or Esc at once)                                                                        </span>
+
+Two tasks are in progress in your notes. The stacked discount in the cart is due first, on 26 Dec.</pre><pre class="nr"><span style="color:#22D68A;font-weight:700">&gt; </span>what am I in the middle of? check my notes
+<span style="color:#8D949C">• tool_search query="list tasks"</span>
+<span style="color:#E9C46A">? call_tool name="mcp__notes__list_tasks"</span>
+<span style="color:#E9C46A">args={"status_filter":"doing"}</span>
+
+<span style="color:#D7DADD;background:#262A2E">                                              </span>
+<span style="color:#D7DADD;background:#262A2E"> </span><span style="color:#D7DADD;background:#262A2E;font-weight:700">Would you like to allow</span><span style="color:#D7DADD;background:#262A2E">                      </span>
+<span style="color:#D7DADD;background:#262A2E"> </span><span style="color:#D7DADD;background:#262A2E;font-weight:700">mcp__notes__list_tasks?</span><span style="color:#D7DADD;background:#262A2E">                      </span>
+<span style="color:#D7DADD;background:#262A2E">                                              </span>
+<span style="color:#D7DADD;background:#262A2E"> status_filter="doing"                        </span>
+<span style="color:#D7DADD;background:#262A2E">                                              </span>
+<span style="color:#D7DADD;background:#262A2E"> </span><span style="color:#0C0E10;background:#5FD9E6">› 1. Yes, this call only (y)                </span><span style="color:#D7DADD;background:#262A2E"> </span>
+<span style="color:#D7DADD;background:#262A2E">   2. Yes, and don't ask again for            </span>
+<span style="color:#D7DADD;background:#262A2E">      mcp__notes__list_tasks, whatever its    </span>
+<span style="color:#D7DADD;background:#262A2E">      arguments, until the daemon stops       </span>
+<span style="color:#D7DADD;background:#262A2E">   3. Yes, and don't ask again for            </span>
+<span style="color:#D7DADD;background:#262A2E">      mcp__notes__list_tasks, whatever its    </span>
+<span style="color:#D7DADD;background:#262A2E">      arguments, in this workspace (saved in  </span>
+<span style="color:#D7DADD;background:#262A2E">      .bounce/settings.local.json)            </span>
+<span style="color:#D7DADD;background:#262A2E">   4. No (n, or Esc at once)                  </span>
+
+Two tasks are in progress in your notes. The
+stacked discount in the cart is due first, on
+26 Dec.</pre></div></div>
+</div></section>
+
+
+<section class="own" id="own"><div class="wrap"><h2>เครื่องของคุณ<br>โมเดลของคุณ<br>งบของคุณ</h2><ul>
+<li><b>รันบนเครื่องหรือเซิร์ฟเวอร์ของคุณเอง</b> แชต ความจำ และไฟล์ของ<span class="nw">บอท</span>เก็บอยู่ที่นั่น</li>
+<li><b>ใช้คีย์ของคุณกับผู้ให้บริการที่เลือก</b> หรือใช้โมเดลในเครื่องผ่าน Ollama หรือ vLLM</li>
+<li><b>ตั้งเพดานค่าโมเดลเป็นดอลลาร์ได้</b> ต่อหนึ่งรันหรือทั้ง<span class="nw">เป้าหมาย</span> พอถึงเพดาน <span class="nw">บอท</span>จะไม่เริ่มงานใหม่ และสรุปว่าทำอะไรไปแล้ว เหลืออะไร</li></ul>
+<p class="note2">ทั้งสามข้อเป็นของ Bounce Bot ถ้าใช้โมเดลบนคลาวด์ ข้อความที่ส่งไปจะถึง<span class="nw">ผู้ให้บริการรายนั้น</span></p></div></section>
+
+<section class="today" id="today"><div class="wrap"><h2>วันนี้เริ่มใช้อะไรได้บ้าง</h2>
+<table><thead><tr><th scope="col">ผลิตภัณฑ์</th><th scope="col">ใช้ทำอะไร</th><th scope="col">ใช้ที่ไหน</th><th scope="col">สถานะวันนี้</th></tr></thead><tbody>
+<tr><th scope="row" class="geist">Bounce Bot</th><td>งานหลายขั้นที่ต้องใช้แอป เว็บ และไฟล์</td><td>เว็บเบราว์เซอร์ ทั้งคอมพิวเตอร์และมือถือ</td><td>ติดตั้งจาก<span class="nw">ซอร์ส</span>ได้แล้ว <a class="lnk" href="#install">ดูวิธีติดตั้ง</a></td></tr>
+<tr><th scope="row" class="mono">bounce</th><td>เขียนและแก้โค้ด</td><td><span class="nw">เทอร์มินัล</span>บน macOS และ Linux</td><td>ยังไม่เปิดให้ดาวน์โหลด</td></tr>
+<tr><th scope="row" class="geist">Project M</th><td>จดโน้ตและงาน ให้ AI อ่านและเขียนได้</td><td>แอปบน macOS และ Windows</td><td>รุ่นทดลอง เปิดให้เฉพาะผู้ได้รับเชิญ</td></tr>
+<tr><th scope="row" class="geist">Pomu</th><td>จับเวลาโฟกัสและจัดรายการงาน</td><td>เว็บเบราว์เซอร์</td><td>เปิดใช้ได้แล้ว <a class="lnk" href="https://pomu.twan-journey.com">เปิด Pomu</a></td></tr></tbody></table>
+<div class="inst" id="install"><div><h2>ติดตั้ง Bounce Bot</h2><p class="lead" style="margin-top:18px"><span class="c">ต้องมี Node.js 24.24 ขึ้นไปในสาย 24, pnpm 12 และ Docker ตอนนี้ยังไม่มีตัวติดตั้งสำเร็จรูป แอปเดสก์ท็อป หรือแอปในสโตร์</span></p><p style="margin-top:22px"><a class="btn" href="https://github.com/pongsaphakmw/bounce-bot#getting-started">เปิดคู่มือบน GitHub</a></p></div>
+<ol><li><p>ดึงโค้ดลงเครื่อง</p><pre>git clone https://github.com/pongsaphakmw/<wbr>bounce-bot.git
+cd bounce-bot
+cp .env.example .env</pre></li><li><p>ใส่รหัสผ่านฐานข้อมูลและคีย์ลับในไฟล์ <span class="mono">.env</span> ตามที่ README บอก แล้วเปิดใช้</p><pre>pnpm install
+pnpm sandbox:build
+pnpm dev</pre></li><li><p>เปิด <span class="mono">http://127.0.0.1:5173</span> สร้างบัญชี ต่อโมเดล แล้วสร้าง<span class="nw">บอท</span>ตัวแรก</p></li></ol></div></div></section>
+
+<section class="pomu" id="pomu"><div class="wrap g"><div><h2>ส่วนนี้ไม่มี AI<br>มีแค่ห้องเล็ก ๆ<br>ให้โฟกัส</h2><p class="lead"><b class="geist">Pomu</b> จับเวลาโฟกัสและจดสิ่งที่ต้องทำ ห้องของคุณจะค่อย ๆ มีของเพิ่มขึ้นเมื่อได้ใช้งาน</p><a class="lnk" href="https://pomu.twan-journey.com">เปิดห้องของคุณ</a></div><div class="v"><video src="art/pomu.mp4" poster="art/pomu.webp" width="1280" height="720" muted loop playsinline preload="none" aria-label="วิดีโอการใช้งาน Pomu"></video><button type="button">เล่นวิดีโอ</button></div></div></section>
+
+<section class="faq" id="faq"><div class="wrap g"><h2>คำถามที่<span class="nw">พบบ่อย</span></h2><div>
+<details><summary>รู้ได้ยังไงว่างานเสร็จจริง</summary><p>หลังทุกรอบ Bounce Bot จะมีการตรวจแยกที่อ่านแชตและผลของเครื่องมือ ถ้าใส่คำสั่งตรวจไว้ คำสั่งนั้นต้องผ่านด้วย การตรวจยังพลาดได้ถ้าเงื่อนไขที่ตั้งไม่ครอบคลุมสิ่งที่คุณต้องการ</p></details>
+<details><summary>แต่ละตัวทำงานร่วมกันหรือยัง</summary><p>bounce ต่อกับ Project M ได้ผ่าน MCP เมื่อทั้งคู่อยู่ในเครื่องเดียวกัน ส่วน Bounce Bot กับ bounce ยังเป็นสองโปรแกรมแยกกัน แต่ใช้หลักตรวจงานแบบเดียวกัน</p></details>
+<details><summary>Bounce Bot ต่างจาก Rakazo ยังไง</summary><p>Bounce Bot พัฒนาต่อจาก Rakazo และฟีเจอร์ส่วนใหญ่มาจากที่นั่น ที่เพิ่มเข้ามาคือ<span class="nw">เป้าหมาย</span>ที่มีการตรวจ แผนงาน กฎที่จำจากคำเตือน การซ้อม<span class="nw">รูทีน</span> และเพดานค่าโมเดล ถ้าอยากได้แอปในสโตร์วันนี้ Rakazo <span class="nw">มีให้แล้ว</span></p></details>
+<details><summary>ต้องจ่ายอะไรบ้าง</summary><p>Bounce Bot ใช้ได้ฟรีภายใต้<span class="nw">สัญญาอนุญาต</span> Apache-2.0 ค่าโมเดลและบริการเสริมจ่ายตรงกับ<span class="nw">ผู้ให้บริการที่คุณเลือก</span></p></details></div></div></section>
+
+<section class="end-s dark"><h2>มีงานไหนที่<br>อยากให้เสร็จจริง</h2><a class="btn" href="#install">ติดตั้ง Bounce Bot</a><div class="bot"><img src="art/bot-shut.webp" width="1400" height="1465" alt="มาสคอต Bounce หลับตา ลูกบอลวางอยู่บนหัว"><img class="orb" src="art/orb.webp" width="360" height="360" alt=""></div></section>
+</main>
+<footer class="foot"><div class="wrap"><span>Bounce Bot พัฒนาต่อจาก <a href="https://github.com/elie222/rakazo">Rakazo</a></span><span class="nw">สัญญาอนุญาต</span> Apache-2.0 <a href="https://github.com/pongsaphakmw/bounce-bot">GitHub</a></div></footer>
+</body></html>

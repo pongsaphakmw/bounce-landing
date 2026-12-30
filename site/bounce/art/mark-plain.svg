@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <radialGradient id="bot-body-grad" cx="62%" cy="28%" r="78%">
+      <stop offset="0%" stop-color="#5EFFB0" />
+      <stop offset="42%" stop-color="#00DC82" />
+      <stop offset="78%" stop-color="#00B86B" />
+      <stop offset="100%" stop-color="#007A47" />
+    </radialGradient>
+    <radialGradient id="bot-flank-shade" cx="18%" cy="68%" r="65%">
+      <stop offset="0%" stop-color="#004D2C" stop-opacity="0.62" />
+      <stop offset="60%" stop-color="#007A47" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#007A47" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="bot-dimple-grad" x1="256" y1="162" x2="256" y2="194" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#007A47" />
+      <stop offset="65%" stop-color="#00B86B" />
+      <stop offset="100%" stop-color="#5EFFB0" stop-opacity="0.7" />
+    </linearGradient>
+    <radialGradient id="bot-orb-grad" cx="64%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#8CFFCA" />
+      <stop offset="48%" stop-color="#00DC82" />
+      <stop offset="100%" stop-color="#008A50" />
+    </radialGradient>
+    <linearGradient id="bot-rim-grad" x1="128" y1="166" x2="384" y2="426" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8CFFCA" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#5EFFB0" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#00DC82" stop-opacity="0.22" />
+    </linearGradient>
+  </defs>
+
+  <!-- Deep Obsidian squircle container -->
+  
+
+  <!-- Hovering Kinetic Orb -->
+  <circle cx="256" cy="118" r="32" fill="url(#bot-orb-grad)" />
+
+  <!-- Capsule-Dome Body with Crown Dimple -->
+  <path
+    d="M 204 170 C 228 186 284 186 308 170 C 362 178 384 226 384 298 C 384 388 354 426 256 426 C 158 426 128 388 128 298 C 128 226 150 178 204 170 Z"
+    fill="url(#bot-body-grad)"
+  />
+  <path
+    d="M 204 170 C 228 186 284 186 308 170 C 362 178 384 226 384 298 C 384 388 354 426 256 426 C 158 426 128 388 128 298 C 128 226 150 178 204 170 Z"
+    fill="url(#bot-flank-shade)"
+  />
+  <path
+    d="M 204 170 C 228 186 284 186 308 170 C 362 178 384 226 384 298 C 384 388 354 426 256 426 C 158 426 128 388 128 298 C 128 226 150 178 204 170 Z"
+    stroke="url(#bot-rim-grad)"
+    stroke-width="2"
+  />
+
+  <!-- Concave Crown Dimple -->
+  <ellipse cx="256" cy="176" rx="46" ry="13" fill="url(#bot-dimple-grad)" opacity="0.88" />
+
+  <!-- Recessed Vertical Pill Eyes -->
+  <rect x="203" y="250" width="26" height="58" rx="13" fill="#0C0E10" />
+  <rect x="283" y="250" width="26" height="58" rx="13" fill="#0C0E10" />
+</svg>

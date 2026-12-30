@@ -1,0 +1,55 @@
+<!--
+title: bounce · แก้โค้ดให้จนกว่าเทสต์จะผ่าน
+desc: ผู้ช่วยเขียนโค้ดในเทอร์มินัล บอกเป้าหมายกับคำสั่งเทสต์ แล้ว bounce จะแก้และรันเทสต์ซ้ำให้เอง
+brand: <img src="art/mark.svg" alt="" width="34" height="34"><span class="mono">bounce</span>
+nav: #diff ดูสิ่งที่แก้|#safe การอนุญาต|#keep ใช้ของเดิมต่อ|#faq คำถาม
+cta: #download <span class="when-open">ดาวน์โหลด</span><span class="when-soon">วิธีติดตั้ง</span>
+-->
+<section class="code dark bh"><div class="wrap"><div class="g">
+  <div class="tx"><h1>แก้โค้ดให้<br>จนกว่าเทสต์<br>จะผ่าน</h1><p class="lead"><b><span class="mono">bounce</span> คือผู้ช่วยเขียนโค้ดในเทอร์มินัล</b> <span class="c">บอกว่าอยากได้อะไร แล้วใส่คำสั่งเทสต์ไว้ bounce จะแก้โค้ด รันเทสต์ แล้วแก้ต่อให้เอง</span></p>
+    <div class="act"><a class="btn" href="#download"><span class="when-open">ดาวน์โหลด bounce</span><span class="when-soon">ดูวิธีติดตั้ง</span></a><p class="cap when-soon">ยังไม่เปิดให้ดาวน์โหลดตอนนี้</p></div></div>
+  <div class="termbox"><img class="bot2" src="art/term-bot.webp" width="1000" height="1035" alt="มาสคอตของ bounce สีดำ ตาเป็นเคอร์เซอร์สีเขียว"><img class="orb2" src="art/term-orb.webp" width="260" height="261" alt="">
+    <div class="term" id="tape"><pre class="wd" data-tape="wide">@@METW@@</pre><pre class="nr" data-tape="narrow">@@METN@@</pre></div>
+    <div class="chap" aria-label="ข้ามไปดูแต่ละช่วง"><button type="button" class="play">หยุด</button><button type="button" data-mark="typed">สั่งงาน</button><button type="button" data-mark="ask-edit">ถามก่อนแก้ไฟล์</button><button type="button" data-mark="bounced">เทสต์ยังไม่ผ่าน</button><button type="button" data-mark="met">เทสต์ผ่านแล้ว</button></div>
+    <p class="cap">อัดจากหน้าจอ bounce ตัวจริง การแก้ไฟล์และการรันเทสต์เกิดขึ้นจริงทั้งหมด มีแค่คำพูดของโมเดลเท่านั้นที่เป็นบทเตรียมไว้</p></div>
+</div></div></section>
+
+<section class="says dark" id="says"><div class="wrap"><h2>เชื่อผลเทสต์<br>ไม่ใช่คำพูดของโมเดล</h2>
+  <dl><div><dt>โมเดลบอกว่า</dt><dd class="mono">Done. Prices with commas are read correctly now.</dd></div><div class="no"><dt>แต่เทสต์บอกว่า</dt><dd class="mono">the check failed (exit code 1) · FAILED (failures=1)</dd></div></dl>
+  <p class="lead">AI อาจบอกว่าเสร็จแล้ว ทั้งที่งานยังไม่เสร็จ bounce เลยดูแค่ว่าคำสั่งเทสต์ของคุณผ่านหรือไม่ ถ้าไม่ผ่านก็กลับไปแก้ต่อ สูงสุด 8 รอบหรือตามจำนวนที่คุณตั้ง และถ้าสองรอบติดกันไม่มีอะไรคืบหน้า ก็จะหยุดแล้วบอกตรง ๆ ว่าติดอยู่</p></div></section>
+
+<section class="diff" id="diff"><div class="wrap g"><div><h2>แก้ตรงไหน<br>เปิดดูได้ทุกบรรทัด</h2><p class="lead">พิมพ์ <code>/diff</code> เพื่อดูว่ามีอะไรเปลี่ยนไปบ้าง ถ้าไม่ถูกใจ พิมพ์ <code>/rewind</code> เพื่อย้อนกลับไปรอบก่อน ทั้งบทสนทนาและไฟล์ที่ bounce แก้ โดยไม่แตะประวัติ git</p></div>
+<div class="paperdiff"><p>prices.py</p><pre>@@DIFF@@</pre></div></div></section>
+
+<section class="safe dark" id="safe"><div class="wrap g"><div class="term"><pre class="wd">@@ASKW@@</pre><pre class="nr">@@ASKN@@</pre></div><div><h2>จะแตะโค้ด<br>bounce ถามก่อน</h2><p class="lead"><span class="c">ในโหมดปกติ bounce จะถามก่อนแก้ไฟล์หรือรันคำสั่ง คุณจะอนุญาตเฉพาะครั้งนี้ หรือให้จำไว้ทั้งโปรเจกต์ก็ได้ ส่วนคำสั่งจะรันอยู่ในแซนด์บ็อกซ์ เขียนไฟล์ได้แค่ในโปรเจกต์กับโฟลเดอร์ชั่วคราว และออกเน็ตได้เฉพาะที่คุณอนุญาต</span></p><p class="cap">แซนด์บ็อกซ์ยังอ่านไฟล์ส่วนใหญ่ในเครื่องได้</p></div></div></section>
+
+<section class="trace" id="trace"><div class="wrap g"><div><h2>ทำอะไรไปบ้าง<br>ย้อนดูได้ทุกขั้น</h2><p class="lead">พิมพ์ <code>bounce trace</code> แล้วจะเห็นลำดับงานของรอบนั้น ทั้งการเรียกโมเดล เครื่องมือที่ใช้ คำสั่งที่รัน และเวลาที่ใช้ไป</p></div><div class="paperdiff"><p>bounce trace</p><pre>@@TRACE@@</pre></div></div></section>
+
+<section class="join" id="join"><div class="wrap g">
+  <div><h2>ถามงานที่จดไว้<br>จากเทอร์มินัล</h2><p class="lead"><span class="c">ถ้าจดงานไว้ใน Project M บนเครื่องเดียวกัน ถาม bounce ได้ว่ามีอะไรค้างอยู่ bounce จะขออนุญาตก่อน แล้วค่อยเข้าไปอ่าน</span></p><p class="cap">สองโปรแกรมนี้ต่อกันจริงผ่าน MCP ส่วนโน้ตเป็นข้อมูลตัวอย่าง และคำพูดของโมเดลเป็นบทที่เตรียมไว้</p></div>
+  <div class="two"><div class="shot brd"><img src="art/m-doing.webp" width="612" height="524" loading="lazy" alt="งานที่กำลังทำใน Project M มีสองงาน แก้ส่วนลดซ้อนในตะกร้า และเพิ่มเทสต์คูปองหมดอายุ"></div><div class="term"><pre class="wd">@@LINKW@@</pre><pre class="nr">@@LINKN@@</pre></div></div>
+</div></section>
+
+<section class="ask keep" id="keep"><div class="wrap modes"><h2>ของเดิมที่มีอยู่<br>ใช้ต่อได้เลย</h2><dl>
+<div><dt>ไฟล์คำสั่งของโปรเจกต์</dt><dd>อ่าน <span class="mono">AGENTS.md</span> และ <span class="mono">CLAUDE.md</span> ที่มีอยู่แล้วได้</dd></div>
+<div><dt>Skills และคำสั่งลัด</dt><dd>ใช้ของที่เขียนไว้ใน <span class="mono">.claude</span> ของโปรเจกต์ได้ หลังจากรัน <span class="mono">bounce trust</span> ในโปรเจกต์นั้นแล้ว</dd></div>
+<div><dt>เครื่องมืออื่น</dt><dd>ต่อเพิ่มผ่าน MCP ได้ และ bounce จะถามคุณก่อนเรียกใช้</dd></div></dl></div></section>
+
+<section class="dl dark" id="download"><div class="wrap">
+  <h2><span class="when-open">ดาวน์โหลด bounce</span><span class="when-soon">ติดตั้งด้วยคำสั่งเดียว</span></h2>
+  <p class="lead when-soon"><b>ยังไม่เปิดให้ดาวน์โหลด</b> <span class="c">คำสั่งนี้จะใช้ได้ในวันที่เปิดตัว</span></p>
+  <p class="lead when-open"><span class="c">ใช้ได้บน macOS และ Linux</span></p>
+  <div class="cmd"><pre>curl -fsSL https://github.com/pongsaphakmw/bounce/<wbr>releases/latest/download/install.sh | sh</pre><button type="button" class="copy when-open">คัดลอก</button></div>
+  <div class="dlg"><ol><li><b>ใส่คีย์</b><p>เพิ่มบรรทัด <code>ANTHROPIC_API_KEY=…</code> ในไฟล์ <code>~/.bounce/.env</code></p></li><li><b>เปิดในโปรเจกต์</b><p>เข้าไปในโฟลเดอร์งานของคุณ แล้วรัน <code>bounce init</code></p></li><li><b>เริ่มสั่งงาน</b><p>พิมพ์ <code>bounce</code> แล้วบอกได้เลยว่าอยากได้อะไร</p></li></ol>
+  <dl><div><dt>macOS</dt><dd>Apple Silicon และ Intel<br>ต้องมี git และ curl</dd></div><div><dt>Linux</dt><dd>x86_64 และ arm64<br>ต้องมี git, curl, bubblewrap และ kernel 5.12+</dd></div></dl></div>
+</div></section>
+
+<section class="faq" id="faq"><div class="wrap g"><h2>คำถามที่<span class="nw">พบบ่อย</span></h2><div>
+<details><summary>ใช้กับโมเดลไหนได้บ้าง</summary><p>ตอนนี้ใช้กับโมเดลของ Anthropic ผ่านคีย์ของคุณเอง ค่าโมเดลจ่ายตรงกับ Anthropic และตั้งงบเป็นดอลลาร์ไว้ได้</p></details>
+<details><summary>ใช้บน Windows ได้ไหม</summary><p>ยังไม่ได้ ตอนนี้รองรับ macOS และ Linux</p></details>
+<details><summary>โค้ดของฉันถูกส่งไปที่ไหน</summary><p>ส่วนที่ bounce อ่านเพื่อทำงานจะถูกส่งไปให้โมเดลของ Anthropic ส่วนประวัติการทำงานเก็บไว้ในโฟลเดอร์ <code>.bounce</code> ของโปรเจกต์</p></details>
+<details><summary>ต้องคอยอัปเดตเองไหม</summary><p>ไม่ต้องเลย โปรแกรมจะเช็กเวอร์ชันใหม่อย่างมากวันละครั้ง แล้วอัปเดตเอง จะตั้งให้แค่แจ้งเตือนหรือปิดไปเลยก็ได้</p></details></div></div></section>
+
+<section class="end-s dark blk"><h2>เทสต์ที่ยังไม่ผ่าน<br>ให้ bounce ลองดู</h2><a class="btn" href="#download"><span class="when-open">ดาวน์โหลด bounce</span><span class="when-soon">ดูวิธีติดตั้ง</span></a><img class="tile-bot" src="art/term-tile.webp" width="1300" height="1127" alt="" loading="lazy"></section>
+<!-- foot -->
+<div class="who"><p class="nm mono"><img src="art/mark-plain.svg" alt="" width="30" height="30">bounce</p><p>ผู้ช่วยเขียนโค้ดในเทอร์มินัล</p></div>@@OTHERS@@

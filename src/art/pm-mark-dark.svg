@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="182 180 660 660">
+  <!-- The gap keeps yellow off the near-white line; masked, so any dark page shows through. -->
+  <mask id="gap" maskUnits="userSpaceOnUse" x="182" y="180" width="660" height="660">
+    <rect x="182" y="180" width="660" height="660" fill="#fff"/>
+    <circle cx="512" cy="586" r="92" fill="#000"/>
+  </mask>
+  <g mask="url(#gap)">
+    <path d="M254 746V399A84 84 0 0 1 396.5 338.7L579.6 516.4A97 97 0 1 1 444.4 516.4L627.5 338.7A84 84 0 0 1 770 399V746" fill="none" stroke="#eceeef" stroke-width="82"/>
+    <circle cx="512" cy="586" r="136" fill="#eceeef"/>
+  </g>
+  <circle cx="512" cy="586" r="70" fill="#ffe45c"/>
+</svg>

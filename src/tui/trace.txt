@@ -1,0 +1,11 @@
+session 01a2a903-1404-72b4-bf16-c574241a4766 · turn 01a2a903-486c-7198-ab3c-fed42c33e244 · ok
+invoke_agent main  9.6s  OK
+  chat scripted-model  1.1s  OK  in 5890 out 120  call 1
+    execute_tool task  618ms  OK  tool task
+      chat scripted-model  580ms  OK  in 3240 out 60  call 2
+        execute_tool execute  80ms  OK  tool execute
+          bounce exec  51ms  ERROR  cmd python3  exit 1  lifetime foreground
+      chat scripted-model  1.1s  OK  in 4020 out 140  call 3
+        execute_tool edit_file  9ms  OK  tool edit_file
+      chat scripted-model  582ms  OK  in 4300 out 36  call 4
+  chat scripted-model  1.1s  OK  in 6010 out 48  call 5
